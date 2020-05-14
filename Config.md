@@ -4,6 +4,7 @@ Here is a list of the module names:
 * vanilla
 * generic
 * tconstruct
+* conarm
 * erebus
 * aquaculture
 * avaritia
