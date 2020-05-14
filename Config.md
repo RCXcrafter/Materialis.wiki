@@ -1,5 +1,5 @@
 # Module Blacklist
-Add the name of a module to this list to prevent it from being loaded.
+Add the name of a module to this list to prevent it from being loaded.  
 Here is a list of the module names:
 * vanilla
 * generic
